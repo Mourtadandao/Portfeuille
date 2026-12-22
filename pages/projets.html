@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Découvrez les projets de Cheikh Mourtada Ndao en développement web, IoT et applications React.">
+    <title>Projets | Cheikh Mourtada Ndao</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/styles.css">
+    <script src="../js/projets.js" defer></script>
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Navigation principale">
+            <a class="brand" href="../index.html" aria-label="Accueil">
+                <span class="brand-mark">CMN</span>
+                <span>Cheikh Mourtada Ndao</span>
+            </a>
+
+            <ul class="nav-links">
+                <li><a href="../index.html">Accueil</a></li>
+                <li><a href="a-propos.html">À propos</a></li>
+                <li><a class="active" href="projets.html">Projets</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <a class="button button-small" href="contact.html">Me contacter</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="projects-hero container" aria-labelledby="projects-page-title">
+            <p class="section-kicker">Réalisations</p>
+            <h1 id="projects-page-title">Des idées transformées en projets.</h1>
+            <p>Explorez mes projets académiques et personnels en développement logiciel, réseaux et technologies web.</p>
+        </section>
+
+        <section class="project-catalog container" aria-label="Catalogue des projets">
+            <div class="project-search">
+                <label for="project-search-input">Rechercher un projet par mot-clé</label>
+                <input id="project-search-input" type="search" placeholder="Ex. React, RFID, favoris..." autocomplete="off">
+                <p id="project-result-count" class="project-result-count" aria-live="polite">3 projets affichés</p>
+            </div>
+
+            <div class="projects-grid project-catalog-grid" id="project-list">
+                <a class="project-card project-card-link catalog-card" data-project href="projets/rfid.html">
+                    <div class="project-visual project-visual-blue" aria-hidden="true">
+                        <img class="project-thumb" src="../images/RFID.jpg" alt="">
+                    </div>
+                    <div class="project-content">
+                        <p class="project-type">Projet académique · 2026</p>
+                        <h2>Système de contrôle d’accès RFID</h2>
+                        <p>
+                            Système de contrôle d’accès par badge RFID, construit autour d’un Arduino Mega
+                            et d’un lecteur RC522, accompagné d’un tableau de bord web. Le projet comprend
+                            une API REST en PHP, un stockage JSON et la modélisation des données avec Merise.
+                        </p>
+                        <ul class="tags" aria-label="Technologies utilisées">
+                            <li>Arduino Mega</li>
+                            <li>RFID RC522</li>
+                            <li>PHP</li>
+                            <li>API REST</li>
+                            <li>JSON</li>
+                            <li>Merise</li>
+                            <li>HTML/CSS</li>
+                        </ul>
+                        <p class="project-contribution"><strong>Réalisation :</strong> conception et présentation du projet devant un jury.</p>
+                        <span class="project-card-action">Voir la fiche complète →</span>
+                    </div>
+                </a>
+
+                <a class="project-card project-card-link catalog-card" data-project href="projets/teranga-blog.html">
+                    <div class="project-visual project-visual-violet" aria-hidden="true">
+                        <img class="project-thumb project-thumb-contain" src="../images/Teranga.jpg" alt="">
+                    </div>
+                    <div class="project-content">
+                        <h2>Teranga Blog</h2>
+                        <p class="project-type">Mini-blog · React</p>
+                        <p>
+                            Application React multipage permettant de rechercher des articles, lire leurs détails
+                            et commentaires, gérer des favoris et parcourir des profils d’auteurs. Les commentaires
+                            sont ajoutés localement, sans être enregistrés dans l’API.
+                        </p>
+                        <ul class="tags" aria-label="Technologies utilisées">
+                            <li>React</li>
+                            <li>Vite</li>
+                            <li>React Router</li>
+                            <li>JavaScript</li>
+                            <li>JSONPlaceholder</li>
+                            <li>Fetch</li>
+                        </ul>
+                        <p class="project-contribution"><strong>Réalisation :</strong> interface, composants, état React, requêtes et navigation par routes.</p>
+                        <p class="project-card-note">États de chargement et d’erreur, routes inconnues (404) et autres fonctions à confirmer selon la version remise.</p>
+                        <span class="project-card-action">Voir la fiche complète →</span>
+                    </div>
+                </a>
+
+                <a class="project-card project-card-link catalog-card" data-project href="projets/catalogue-animes.html">
+                    <div class="project-visual project-visual-cyan" aria-hidden="true">
+                        <img class="project-thumb" src="../images/anime.jpg" alt="">
+                    </div>
+                    <div class="project-content">
+                        <p class="project-type">Atelier React · Application web</p>
+                        <h2>Catalogue d’animés</h2>
+                        <p>
+                            Application de découverte avec recherche, filtres, fiches détaillées, favoris
+                            et aperçu vidéo en modale. Elle prévoit les états de chargement, d’erreur,
+                            les résultats vides et une image de remplacement.
+                        </p>
+                        <ul class="tags" aria-label="Technologies utilisées">
+                            <li>React</li>
+                            <li>JavaScript</li>
+                            <li>JSON local</li>
+                            <li>Composants UI</li>
+                            <li>API à confirmer</li>
+                        </ul>
+                        <p class="project-contribution"><strong>Contribution :</strong> adaptation du prototype, branchement des données, tests et vérifications d’accessibilité. Rôle exact à compléter.</p>
+                        <p class="project-card-note">La source finale des métadonnées (données locales ou API AniList/GraphQL) reste à confirmer.</p>
+                        <span class="project-card-action">Voir la fiche complète →</span>
+                    </div>
+                </a>
+            </div>
+
+            <p class="project-empty" id="project-empty" hidden>Aucun projet ne correspond à cette recherche.</p>
+        </section>
+
+        <section class="cta-section container" aria-labelledby="projects-cta-title">
+            <div>
+                <p class="section-kicker">Une idée à réaliser ?</p>
+                <h2 id="projects-cta-title">Parlons de votre projet.</h2>
+            </div>
+            <a class="button" href="demande-projet.html">Faire une demande</a>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <p>© 2026 Cheikh Mourtada Ndao</p>
+            <div class="footer-links">
+                <a href="https://github.com/Mourtadandao" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/mourtada-ndao-991238401/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="mailto:ndaomourtada05@gmail.com">E-mail</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

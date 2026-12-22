@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Détails du projet Teranga Blog, une application React multipage de Cheikh Mourtada Ndao.">
+    <title>Teranga Blog | Cheikh Mourtada Ndao</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../css/styles.css">
+</head>
+<body>
+    <header class="site-header">
+        <nav class="nav container" aria-label="Navigation principale">
+            <a class="brand" href="../../index.html" aria-label="Accueil">
+                <span class="brand-mark">CMN</span>
+                <span>Cheikh Mourtada Ndao</span>
+            </a>
+            <ul class="nav-links">
+                <li><a href="../../index.html">Accueil</a></li>
+                <li><a href="../a-propos.html">À propos</a></li>
+                <li><a class="active" href="../projets.html">Projets</a></li>
+                <li><a href="../contact.html">Contact</a></li>
+            </ul>
+            <a class="button button-small" href="../contact.html">Me contacter</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="project-detail-hero container">
+            <a class="back-link" href="../projets.html">← Retour aux projets</a>
+            <p class="section-kicker">Mini-blog · React</p>
+            <h1>Teranga Blog</h1>
+            <p>Une application web multipage pour parcourir des articles, découvrir leurs auteurs et gérer ses favoris.</p>
+        </section>
+
+        <section class="project-detail-layout container">
+            <div class="project-detail-main">
+                <figure class="project-detail-image project-detail-image-contain">
+                    <img src="../../images/Teranga.jpg" alt="Logo du projet Teranga Blog">
+                    <figcaption>Identité visuelle du mini-blog Teranga Blog.</figcaption>
+                </figure>
+
+                <section class="detail-section" aria-labelledby="teranga-about-title">
+                    <p class="section-kicker">Présentation</p>
+                    <h2 id="teranga-about-title">À propos du projet</h2>
+                    <p>
+                        Teranga Blog est un projet individuel développé avec React. Il utilise JSONPlaceholder
+                        en lecture seule pour charger les articles, commentaires et profils d’auteurs.
+                        La navigation entre les pages se fait avec React Router, sans rechargement complet.
+                    </p>
+                </section>
+
+                <section class="detail-section" aria-labelledby="teranga-features-title">
+                    <p class="section-kicker">Fonctionnalités</p>
+                    <h2 id="teranga-features-title">Parcourir, rechercher et enregistrer</h2>
+                    <ul class="detail-list">
+                        <li>Consulter les articles et filtrer la liste par titre.</li>
+                        <li>Ouvrir une page dédiée à un article et lire ses commentaires.</li>
+                        <li>Ajouter un commentaire avec validation; il reste local et n’est pas écrit dans l’API.</li>
+                        <li>Ajouter des articles aux favoris, consulter le compteur et ouvrir la liste des favoris.</li>
+                        <li>Parcourir les auteurs et accéder à leurs fiches et articles.</li>
+                        <li>Afficher les états de chargement, d’erreur et les routes inconnues (404).</li>
+                    </ul>
+                </section>
+
+                <section class="detail-section" aria-labelledby="teranga-role-title">
+                    <p class="section-kicker">Contribution</p>
+                    <h2 id="teranga-role-title">Mon rôle</h2>
+                    <p>
+                        Projet réalisé individuellement : développement de l’interface et des composants,
+                        gestion de l’état React, appels API avec Fetch et mise en place de la navigation.
+                    </p>
+                </section>
+            </div>
+
+            <aside class="project-detail-sidebar" aria-label="Informations du projet">
+                <section class="detail-sidebar-card">
+                    <h2>Technologies</h2>
+                    <ul class="tags">
+                        <li>React</li>
+                        <li>Vite</li>
+                        <li>JSX</li>
+                        <li>React Router</li>
+                        <li>useState</li>
+                        <li>useEffect</li>
+                        <li>Fetch</li>
+                        <li>AbortController</li>
+                        <li>JSONPlaceholder</li>
+                        <li>CSS</li>
+                    </ul>
+                </section>
+                <section class="detail-sidebar-card">
+                    <h2>Informations</h2>
+                    <dl class="project-facts">
+                        <div><dt>Type</dt><dd>Application web</dd></div>
+                        <div><dt>API</dt><dd>Lecture seule</dd></div>
+                        <div><dt>Vidéo</dt><dd>Non prévue</dd></div>
+                    </dl>
+                </section>
+            </aside>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-layout">
+            <p>© 2026 Cheikh Mourtada Ndao</p>
+            <div class="footer-links">
+                <a href="https://github.com/Mourtadandao" target="_blank" rel="noopener noreferrer">GitHub</a>
+                <a href="https://www.linkedin.com/in/mourtada-ndao-991238401/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                <a href="mailto:ndaomourtada05@gmail.com">E-mail</a>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
